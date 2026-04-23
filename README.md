@@ -1,9 +1,6 @@
 # palestra-rest-reply
 
 
-Perfeito 👍  
-Abaixo está **um prompt completo, claro e bem estruturado** que você pode usar para pedir a outra IA (ou a mesma) gerar a **API REST em Python 3.14 com Django Rest Framework**, atendendo todos os requisitos que você descreveu.
-
 ***
 
 ## ✅ Prompt sugerido
